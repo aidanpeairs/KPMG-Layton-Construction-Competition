@@ -86,6 +86,10 @@ Both dashboards are single HTML files with the data embedded, so they open direc
 
 The dashboards were generated during development and are not rebuilt by a script in this repository.
 
+**Live Dashboards**
+- [Main Dashboard] (https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/main_dashboard.html)
+- [Agentic Replay Dashboard] (https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/agent_replay_dashboard.html)
+
 ## Limitations
 
 Mock data; observational associations; several factors tested, so some p-values may be chance; the agent replay is in-sample; 8 incidents and 41 good catches fall before the replay's first Monday.
