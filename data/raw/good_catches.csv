@@ -1,0 +1,1001 @@
+﻿GOOD_CATCH_ID,JOB_ID,REPORT_DATE,HAZARD_CATEGORY,GOOD_CATCH_DESCRIPTION,POTENTIAL_SEVERITY,IMMEDIATE_ACTION_TAKEN,FOLLOW_UP_REQUIRED_FLAG,FOLLOW_UP_STATUS
+GC-000001,JOB-002,1/26/2024,Electrical,Damaged extension cord was found before tools were used.,Medium,Cord removed from service.,N,Not Required
+GC-000002,JOB-007,2/16/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000003,JOB-001,3/4/2024,Struck-By,Spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000004,JOB-004,4/20/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000005,JOB-003,5/6/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000006,JOB-010,6/17/2024,Electrical,Damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000007,JOB-003,7/9/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000008,JOB-009,8/15/2024,Housekeeping,Loose debris was found near a staging area before shift start.,Medium,Debris removed.,Y,Open
+GC-000009,JOB-015,9/27/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000010,JOB-003,10/30/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000011,JOB-001,11/20/2024,Housekeeping,Loose debris was found near a storage area.,Medium,Debris removed.,N,Not Required
+GC-000012,JOB-005,12/4/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000013,JOB-007,1/3/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000014,JOB-012,2/10/2025,Housekeeping,Loose debris was found in the excavator cab.,Medium,Debris removed.,N,Not Required
+GC-000015,JOB-003,3/15/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000016,JOB-023,4/1/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000017,JOB-019,5/23/2025,Struck-By,A spotter stopped a backing vehicle before it hit a parked car.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000018,JOB-019,6/13/2025,Electrical,A damaged extension cord.,Medium,Cord removed from service.,N,Not Required
+GC-000019,JOB-015,7/31/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000020,JOB-023,8/5/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000021,JOB-026,9/2/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000022,JOB-011,10/23/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000023,JOB-003,11/10/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000024,JOB-028,12/16/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000025,JOB-016,1/13/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000026,JOB-040,2/6/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000027,JOB-003,3/29/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000028,JOB-037,4/29/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000029,JOB-037,5/24/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000030,JOB-033,6/8/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000031,JOB-036,7/23/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000032,JOB-036,8/26/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000033,JOB-029,9/20/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000034,JOB-002,1/19/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000035,JOB-010,2/8/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000036,JOB-005,3/6/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000037,JOB-004,4/19/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000038,JOB-004,5/17/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000039,JOB-008,6/19/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000040,JOB-008,7/18/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000041,JOB-009,8/2/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000042,JOB-010,9/21/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000043,JOB-004,10/4/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000044,JOB-020,11/7/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000045,JOB-013,12/20/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000046,JOB-017,1/17/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000047,JOB-012,2/19/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000048,JOB-014,3/31/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000049,JOB-011,4/3/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000050,JOB-026,5/22/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000051,JOB-001,6/9/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000052,JOB-019,7/10/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000053,JOB-013,8/13/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000054,JOB-026,9/5/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000055,JOB-027,10/24/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000056,JOB-038,11/26/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000057,JOB-028,12/23/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000058,JOB-027,1/26/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000059,JOB-023,2/25/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000060,JOB-037,3/31/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000061,JOB-027,4/27/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000062,JOB-001,5/28/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000063,JOB-036,6/12/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000064,JOB-040,7/6/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000065,JOB-034,8/28/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000066,JOB-039,9/22/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000067,JOB-003,1/23/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000068,JOB-010,2/5/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000069,JOB-007,3/11/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000070,JOB-004,4/3/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000071,JOB-004,5/24/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000072,JOB-001,6/20/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000073,JOB-002,7/3/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000074,JOB-008,8/30/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000075,JOB-004,9/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000076,JOB-019,10/24/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000077,JOB-006,11/5/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000078,JOB-016,12/17/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000079,JOB-005,1/4/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000080,JOB-028,2/3/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000081,JOB-020,3/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000082,JOB-001,4/15/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000083,JOB-015,5/5/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000084,JOB-019,6/3/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000085,JOB-017,7/24/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000086,JOB-011,8/5/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000087,JOB-016,9/13/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000088,JOB-029,10/3/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000089,JOB-021,11/17/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000090,JOB-030,12/31/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000091,JOB-018,1/7/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000092,JOB-016,2/10/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000093,JOB-023,3/11/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000094,JOB-036,4/19/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000095,JOB-017,5/9/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000096,JOB-013,6/1/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000097,JOB-013,7/3/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000098,JOB-025,8/27/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000099,JOB-013,9/4/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000100,JOB-010,1/21/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000101,JOB-003,2/20/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000102,JOB-006,3/26/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000103,JOB-008,4/24/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000104,JOB-003,5/30/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000105,JOB-010,6/15/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000106,JOB-014,7/29/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000107,JOB-009,8/28/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000108,JOB-009,9/18/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000109,JOB-004,10/9/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000110,JOB-009,11/21/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000111,JOB-020,12/11/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000112,JOB-020,1/9/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000113,JOB-023,2/28/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000114,JOB-003,3/30/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000115,JOB-028,4/24/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000116,JOB-020,5/13/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000117,JOB-013,6/26/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000118,JOB-019,7/25/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000119,JOB-023,8/28/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000120,JOB-021,9/24/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000121,JOB-018,10/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000122,JOB-016,11/28/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000123,JOB-026,12/22/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000124,JOB-029,1/26/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000125,JOB-021,2/13/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000126,JOB-039,3/25/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000127,JOB-035,4/23/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000128,JOB-001,5/15/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000129,JOB-001,6/22/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000130,JOB-022,7/20/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000131,JOB-029,8/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000132,JOB-031,9/3/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000133,JOB-006,1/29/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000134,JOB-002,2/16/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000135,JOB-010,3/21/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000136,JOB-010,4/29/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000137,JOB-002,5/15/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000138,JOB-009,6/27/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000139,JOB-005,7/11/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000140,JOB-010,8/3/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000141,JOB-009,9/12/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000142,JOB-014,10/25/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000143,JOB-001,11/13/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000144,JOB-012,12/17/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000145,JOB-012,1/1/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000146,JOB-012,2/18/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000147,JOB-016,3/27/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000148,JOB-002,4/18/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000149,JOB-001,5/8/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000150,JOB-012,6/5/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000151,JOB-026,7/10/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000152,JOB-022,8/26/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000153,JOB-002,9/1/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000154,JOB-025,10/1/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000155,JOB-026,11/12/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000156,JOB-027,12/24/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000157,JOB-039,1/28/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000158,JOB-034,2/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000159,JOB-034,3/7/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000160,JOB-036,4/17/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000161,JOB-040,5/6/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000162,JOB-040,6/29/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000163,JOB-038,7/19/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000164,JOB-037,8/26/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000165,JOB-037,9/12/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000166,JOB-008,1/19/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000167,JOB-010,2/28/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000168,JOB-001,3/6/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000169,JOB-002,4/19/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000170,JOB-009,5/29/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000171,JOB-004,6/25/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000172,JOB-009,7/30/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000173,JOB-018,8/12/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000174,JOB-011,9/30/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000175,JOB-010,10/10/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000176,JOB-010,11/27/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000177,JOB-003,12/13/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000178,JOB-015,1/17/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000179,JOB-014,2/20/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000180,JOB-017,3/21/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000181,JOB-020,4/19/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000182,JOB-014,5/28/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000183,JOB-018,6/22/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000184,JOB-019,7/25/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000185,JOB-019,8/8/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000186,JOB-015,9/2/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000187,JOB-025,10/13/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000188,JOB-028,11/28/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000189,JOB-022,12/18/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000190,JOB-037,1/24/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000191,JOB-018,2/8/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000192,JOB-035,3/12/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000193,JOB-020,4/2/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000194,JOB-027,5/26/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000195,JOB-017,6/19/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000196,JOB-037,7/24/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000197,JOB-034,8/31/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000198,JOB-027,9/1/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000199,JOB-009,1/10/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000200,JOB-001,2/13/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000201,JOB-006,3/22/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000202,JOB-008,4/30/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000203,JOB-018,5/2/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000204,JOB-003,6/20/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000205,JOB-018,7/23/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000206,JOB-008,8/19/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000207,JOB-002,9/6/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000208,JOB-014,10/11/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000209,JOB-001,11/1/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000210,JOB-006,12/12/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000211,JOB-001,1/9/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000212,JOB-012,2/7/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000213,JOB-020,3/11/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000214,JOB-011,4/23/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000215,JOB-012,5/16/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000216,JOB-003,6/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000217,JOB-018,7/3/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000218,JOB-017,8/19/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000219,JOB-027,9/9/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000220,JOB-030,10/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000221,JOB-017,11/25/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000222,JOB-023,12/15/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000223,JOB-032,1/20/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000224,JOB-032,2/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000225,JOB-003,3/6/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000226,JOB-032,4/24/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000227,JOB-024,5/18/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000228,JOB-027,6/22/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000229,JOB-022,7/16/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000230,JOB-029,8/21/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000231,JOB-039,9/30/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000232,JOB-003,1/12/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000233,JOB-004,2/21/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000234,JOB-006,3/15/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000235,JOB-005,4/30/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000236,JOB-009,5/3/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000237,JOB-007,6/25/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000238,JOB-003,7/25/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000239,JOB-004,8/5/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000240,JOB-006,9/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000241,JOB-007,10/9/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000242,JOB-008,11/19/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000243,JOB-013,12/24/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000244,JOB-013,1/27/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000245,JOB-016,2/25/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000246,JOB-018,3/17/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000247,JOB-017,4/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000248,JOB-017,5/19/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000249,JOB-021,6/14/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000250,JOB-017,7/15/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000251,JOB-020,8/7/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000252,JOB-013,9/27/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000253,JOB-029,10/18/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000254,JOB-036,11/11/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000255,JOB-020,12/18/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000256,JOB-023,1/27/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000257,JOB-038,2/9/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000258,JOB-001,3/13/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000259,JOB-036,4/15/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000260,JOB-029,5/13/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000261,JOB-040,6/10/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000262,JOB-027,7/3/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000263,JOB-030,8/19/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000264,JOB-002,9/14/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000265,JOB-009,1/4/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000266,JOB-005,2/9/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000267,JOB-001,3/18/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000268,JOB-010,4/16/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000269,JOB-008,5/1/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000270,JOB-007,6/4/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000271,JOB-001,7/13/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000272,JOB-015,8/7/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000273,JOB-003,9/25/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000274,JOB-003,10/28/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000275,JOB-012,11/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000276,JOB-010,12/3/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000277,JOB-003,1/23/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000278,JOB-006,2/20/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000279,JOB-001,3/5/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000280,JOB-012,4/1/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000281,JOB-015,5/29/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000282,JOB-002,6/20/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000283,JOB-012,7/21/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000284,JOB-015,8/13/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000285,JOB-019,9/22/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000286,JOB-016,10/22/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000287,JOB-028,11/13/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000288,JOB-035,12/25/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000289,JOB-037,1/6/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000290,JOB-029,2/26/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000291,JOB-013,3/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000292,JOB-040,4/15/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000293,JOB-017,5/15/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000294,JOB-040,6/27/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000295,JOB-037,7/23/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000296,JOB-017,8/27/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000297,JOB-024,9/30/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000298,JOB-006,1/1/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000299,JOB-002,2/6/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000300,JOB-004,3/7/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000301,JOB-002,4/4/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000302,JOB-009,5/6/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000303,JOB-008,6/22/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000304,JOB-001,7/17/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000305,JOB-003,8/14/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000306,JOB-014,9/27/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000307,JOB-020,10/23/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000308,JOB-006,11/27/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000309,JOB-018,12/16/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000310,JOB-020,1/14/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000311,JOB-017,2/21/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000312,JOB-001,3/5/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000313,JOB-020,4/28/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000314,JOB-026,5/6/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000315,JOB-002,6/6/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000316,JOB-019,7/25/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000317,JOB-013,8/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000318,JOB-030,9/20/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000319,JOB-025,10/7/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000320,JOB-026,11/4/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000321,JOB-018,12/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000322,JOB-013,1/30/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000323,JOB-023,2/10/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000324,JOB-037,3/23/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000325,JOB-035,4/3/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000326,JOB-040,5/26/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000327,JOB-035,6/30/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000328,JOB-040,7/19/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000329,JOB-029,8/25/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000330,JOB-017,9/18/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000331,JOB-003,1/25/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000332,JOB-008,2/12/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000333,JOB-009,3/14/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000334,JOB-003,4/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000335,JOB-009,5/1/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000336,JOB-001,6/4/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000337,JOB-020,7/20/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000338,JOB-007,8/26/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000339,JOB-020,9/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000340,JOB-003,10/11/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000341,JOB-015,11/8/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000342,JOB-018,12/21/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000343,JOB-014,1/13/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000344,JOB-019,2/6/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000345,JOB-002,3/23/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000346,JOB-003,4/14/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000347,JOB-001,5/15/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000348,JOB-015,6/18/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000349,JOB-019,7/25/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000350,JOB-012,8/17/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000351,JOB-022,9/15/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000352,JOB-012,10/31/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000353,JOB-030,11/6/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000354,JOB-021,12/22/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000355,JOB-027,1/12/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000356,JOB-001,2/3/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000357,JOB-029,3/3/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000358,JOB-023,4/3/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000359,JOB-021,5/29/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000360,JOB-020,6/26/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000361,JOB-003,7/21/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000362,JOB-002,8/5/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000363,JOB-031,9/14/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000364,JOB-005,1/23/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000365,JOB-001,2/26/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000366,JOB-006,3/28/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000367,JOB-002,4/23/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000368,JOB-010,5/6/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000369,JOB-003,6/14/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000370,JOB-008,7/16/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000371,JOB-006,8/6/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000372,JOB-010,9/11/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000373,JOB-011,10/14/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000374,JOB-016,11/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000375,JOB-014,12/17/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000376,JOB-001,1/12/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000377,JOB-002,2/6/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000378,JOB-011,3/23/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000379,JOB-028,4/2/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000380,JOB-001,5/2/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000381,JOB-003,6/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000382,JOB-011,7/31/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000383,JOB-014,8/19/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000384,JOB-013,9/9/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000385,JOB-020,10/23/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000386,JOB-029,11/18/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000387,JOB-024,12/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000388,JOB-021,1/12/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000389,JOB-040,2/18/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000390,JOB-026,3/19/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000391,JOB-001,4/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000392,JOB-034,5/15/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000393,JOB-029,6/26/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000394,JOB-003,7/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000395,JOB-032,8/14/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000396,JOB-021,9/1/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000397,JOB-010,1/10/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000398,JOB-003,2/29/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000399,JOB-003,3/27/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000400,JOB-006,4/9/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000401,JOB-008,5/17/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000402,JOB-018,6/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000403,JOB-005,7/26/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000404,JOB-003,8/30/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000405,JOB-003,9/4/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000406,JOB-007,10/28/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000407,JOB-014,11/15/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000408,JOB-014,12/24/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000409,JOB-016,1/17/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000410,JOB-028,2/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000411,JOB-011,3/2/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000412,JOB-014,4/1/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000413,JOB-026,5/23/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000414,JOB-015,6/24/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000415,JOB-017,7/19/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000416,JOB-020,8/8/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000417,JOB-030,9/5/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000418,JOB-027,10/16/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000419,JOB-016,11/12/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000420,JOB-013,12/26/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000421,JOB-017,1/31/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000422,JOB-016,2/20/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000423,JOB-025,3/24/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000424,JOB-031,4/18/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000425,JOB-013,5/18/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000426,JOB-036,6/1/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000427,JOB-038,7/23/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000428,JOB-029,8/12/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000429,JOB-037,9/6/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000430,JOB-007,1/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000431,JOB-001,2/16/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000432,JOB-010,3/21/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000433,JOB-002,4/25/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000434,JOB-004,5/6/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000435,JOB-018,6/12/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000436,JOB-003,7/30/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000437,JOB-006,8/26/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000438,JOB-006,9/11/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000439,JOB-017,10/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000440,JOB-003,11/1/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000441,JOB-011,12/30/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000442,JOB-019,1/13/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000443,JOB-002,2/21/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000444,JOB-018,3/21/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000445,JOB-003,4/14/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000446,JOB-026,5/24/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000447,JOB-017,6/26/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000448,JOB-013,7/14/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000449,JOB-025,8/12/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000450,JOB-014,9/16/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000451,JOB-033,10/31/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000452,JOB-028,11/16/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000453,JOB-018,12/21/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000454,JOB-013,1/20/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000455,JOB-035,2/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000456,JOB-026,3/8/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000457,JOB-037,4/6/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000458,JOB-030,5/4/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000459,JOB-038,6/11/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000460,JOB-039,7/24/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000461,JOB-033,8/14/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000462,JOB-003,9/7/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000463,JOB-003,1/4/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000464,JOB-008,2/25/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000465,JOB-004,3/12/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000466,JOB-001,4/13/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000467,JOB-006,5/7/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000468,JOB-010,6/27/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000469,JOB-010,7/8/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000470,JOB-003,8/28/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000471,JOB-010,9/12/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000472,JOB-006,10/9/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000473,JOB-011,11/13/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000474,JOB-006,12/19/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000475,JOB-013,1/31/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000476,JOB-015,2/24/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000477,JOB-002,3/7/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000478,JOB-028,4/9/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000479,JOB-011,5/20/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000480,JOB-002,6/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000481,JOB-013,7/30/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000482,JOB-023,8/18/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000483,JOB-026,9/1/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000484,JOB-026,10/6/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000485,JOB-030,11/27/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000486,JOB-037,12/26/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000487,JOB-013,1/20/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000488,JOB-025,2/12/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000489,JOB-029,3/9/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000490,JOB-030,4/22/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000491,JOB-030,5/14/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000492,JOB-029,6/14/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000493,JOB-036,7/2/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000494,JOB-034,8/7/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000495,JOB-025,9/25/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000496,JOB-010,1/18/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000497,JOB-006,2/28/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000498,JOB-007,3/4/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000499,JOB-007,4/25/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000500,JOB-002,5/22/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000501,JOB-006,6/13/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000502,JOB-006,7/10/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000503,JOB-001,8/4/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000504,JOB-005,9/20/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000505,JOB-008,10/18/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000506,JOB-015,11/26/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000507,JOB-001,12/9/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000508,JOB-007,1/15/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000509,JOB-007,2/17/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000510,JOB-015,3/21/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000511,JOB-019,4/2/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000512,JOB-018,5/20/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000513,JOB-020,6/5/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000514,JOB-021,7/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000515,JOB-012,8/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000516,JOB-012,9/26/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000517,JOB-029,10/30/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000518,JOB-001,11/2/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000519,JOB-038,12/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000520,JOB-032,1/28/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000521,JOB-030,2/8/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000522,JOB-030,3/18/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000523,JOB-038,4/22/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000524,JOB-029,5/21/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000525,JOB-023,6/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000526,JOB-040,7/10/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000527,JOB-038,8/4/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000528,JOB-036,9/28/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000529,JOB-002,1/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000530,JOB-004,2/6/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000531,JOB-004,3/27/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000532,JOB-002,4/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000533,JOB-001,5/24/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000534,JOB-009,6/1/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000535,JOB-015,7/2/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000536,JOB-005,8/23/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000537,JOB-004,9/12/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000538,JOB-010,10/4/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000539,JOB-016,11/10/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000540,JOB-018,12/22/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000541,JOB-001,1/24/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000542,JOB-001,2/3/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000543,JOB-002,3/30/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000544,JOB-012,4/15/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000545,JOB-017,5/15/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000546,JOB-018,6/11/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000547,JOB-028,7/16/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000548,JOB-014,8/7/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000549,JOB-028,9/26/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000550,JOB-029,10/24/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000551,JOB-023,11/20/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000552,JOB-019,12/18/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000553,JOB-027,1/26/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000554,JOB-026,2/11/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000555,JOB-020,3/2/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000556,JOB-029,4/7/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000557,JOB-034,5/7/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000558,JOB-024,6/19/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000559,JOB-029,7/24/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000560,JOB-003,8/3/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000561,JOB-025,9/8/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000562,JOB-010,1/12/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000563,JOB-001,2/13/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000564,JOB-007,3/29/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000565,JOB-009,4/16/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000566,JOB-010,5/3/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000567,JOB-008,6/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000568,JOB-015,7/24/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000569,JOB-007,8/22/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000570,JOB-015,9/16/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000571,JOB-002,10/8/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000572,JOB-019,11/20/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000573,JOB-011,12/30/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000574,JOB-012,1/8/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000575,JOB-007,2/17/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000576,JOB-011,3/3/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000577,JOB-028,4/23/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000578,JOB-014,5/13/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000579,JOB-018,6/11/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000580,JOB-003,7/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000581,JOB-024,8/5/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000582,JOB-030,9/24/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000583,JOB-002,10/29/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000584,JOB-019,11/27/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000585,JOB-016,12/31/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000586,JOB-025,1/7/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000587,JOB-033,2/24/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000588,JOB-002,3/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000589,JOB-002,4/17/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000590,JOB-032,5/8/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000591,JOB-037,6/30/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000592,JOB-030,7/1/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000593,JOB-038,8/20/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000594,JOB-036,9/15/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000595,JOB-003,1/5/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000596,JOB-008,2/21/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000597,JOB-004,3/11/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000598,JOB-010,4/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000599,JOB-008,5/14/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000600,JOB-015,6/16/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000601,JOB-020,7/5/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000602,JOB-005,8/14/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000603,JOB-004,9/16/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000604,JOB-014,10/23/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000605,JOB-015,11/6/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000606,JOB-001,12/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000607,JOB-013,1/8/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000608,JOB-014,2/23/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000609,JOB-003,3/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000610,JOB-011,4/8/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000611,JOB-012,5/14/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000612,JOB-003,6/14/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000613,JOB-026,7/16/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000614,JOB-019,8/21/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000615,JOB-030,9/4/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000616,JOB-021,10/16/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000617,JOB-024,11/18/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000618,JOB-018,12/8/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000619,JOB-028,1/2/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000620,JOB-026,2/14/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000621,JOB-029,3/18/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000622,JOB-025,4/17/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000623,JOB-017,5/6/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000624,JOB-038,6/3/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000625,JOB-037,7/13/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000626,JOB-027,8/11/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000627,JOB-013,9/18/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000628,JOB-006,1/30/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000629,JOB-009,2/7/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000630,JOB-008,3/21/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000631,JOB-001,4/9/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000632,JOB-010,5/17/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000633,JOB-015,6/10/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000634,JOB-018,7/28/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000635,JOB-018,8/21/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000636,JOB-004,9/18/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000637,JOB-017,10/21/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000638,JOB-006,11/8/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000639,JOB-012,12/11/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000640,JOB-014,1/17/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000641,JOB-014,2/27/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000642,JOB-028,3/5/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000643,JOB-015,4/4/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000644,JOB-018,5/15/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000645,JOB-019,6/12/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000646,JOB-018,7/20/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000647,JOB-024,8/21/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000648,JOB-012,9/16/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000649,JOB-013,10/23/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000650,JOB-027,11/7/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000651,JOB-038,12/27/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000652,JOB-022,1/1/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000653,JOB-020,2/16/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000654,JOB-016,3/17/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000655,JOB-037,4/3/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000656,JOB-023,5/29/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000657,JOB-025,6/19/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000658,JOB-033,7/4/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000659,JOB-035,8/3/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000660,JOB-033,9/20/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000661,JOB-005,1/29/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000662,JOB-008,2/8/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000663,JOB-007,3/24/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000664,JOB-002,4/10/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000665,JOB-010,5/28/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000666,JOB-006,6/24/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000667,JOB-005,7/26/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000668,JOB-007,8/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000669,JOB-002,9/18/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000670,JOB-020,10/24/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000671,JOB-013,11/28/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000672,JOB-019,12/11/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000673,JOB-011,1/11/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000674,JOB-001,2/21/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000675,JOB-014,3/12/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000676,JOB-018,4/14/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000677,JOB-026,5/27/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000678,JOB-001,6/5/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000679,JOB-016,7/28/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000680,JOB-001,8/25/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000681,JOB-015,9/17/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000682,JOB-027,10/23/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000683,JOB-035,11/11/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000684,JOB-033,12/25/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000685,JOB-036,1/31/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000686,JOB-023,2/9/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000687,JOB-002,3/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000688,JOB-022,4/1/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000689,JOB-027,5/28/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000690,JOB-031,6/18/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000691,JOB-029,7/22/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000692,JOB-040,8/31/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000693,JOB-025,9/20/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000694,JOB-005,1/19/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000695,JOB-005,2/7/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000696,JOB-007,3/6/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000697,JOB-018,4/29/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000698,JOB-008,5/8/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000699,JOB-003,6/27/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000700,JOB-018,7/24/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000701,JOB-018,8/5/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000702,JOB-003,9/7/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000703,JOB-019,10/8/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000704,JOB-006,11/27/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000705,JOB-015,12/31/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000706,JOB-006,1/4/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000707,JOB-028,2/11/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000708,JOB-017,3/25/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000709,JOB-014,4/12/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000710,JOB-002,5/7/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000711,JOB-021,6/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000712,JOB-003,7/30/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000713,JOB-023,8/13/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000714,JOB-024,9/17/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000715,JOB-025,10/1/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000716,JOB-018,11/19/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000717,JOB-028,12/31/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000718,JOB-002,1/2/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000719,JOB-001,2/17/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000720,JOB-023,3/17/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000721,JOB-013,4/29/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000722,JOB-026,5/5/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000723,JOB-036,6/30/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000724,JOB-025,7/31/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000725,JOB-038,8/26/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000726,JOB-033,9/24/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000727,JOB-001,1/3/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000728,JOB-004,2/1/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000729,JOB-008,3/14/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000730,JOB-009,4/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000731,JOB-015,5/15/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000732,JOB-010,6/26/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000733,JOB-005,7/8/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000734,JOB-006,8/9/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000735,JOB-006,9/28/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000736,JOB-004,10/30/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000737,JOB-010,11/1/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000738,JOB-020,12/25/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000739,JOB-013,1/31/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000740,JOB-017,2/3/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000741,JOB-023,3/18/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000742,JOB-019,4/1/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000743,JOB-001,5/13/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000744,JOB-018,6/4/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000745,JOB-019,7/24/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000746,JOB-026,8/4/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000747,JOB-018,9/23/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000748,JOB-017,10/6/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000749,JOB-037,11/14/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000750,JOB-027,12/25/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000751,JOB-002,1/1/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000752,JOB-030,2/18/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000753,JOB-016,3/18/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000754,JOB-001,4/7/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000755,JOB-032,5/11/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000756,JOB-013,6/29/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000757,JOB-025,7/8/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000758,JOB-039,8/18/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000759,JOB-031,9/17/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000760,JOB-003,1/19/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000761,JOB-005,2/21/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000762,JOB-001,3/26/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000763,JOB-002,4/5/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000764,JOB-009,5/13/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000765,JOB-018,6/7/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000766,JOB-015,7/18/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000767,JOB-015,8/26/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000768,JOB-006,9/28/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000769,JOB-020,10/7/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000770,JOB-006,11/15/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000771,JOB-008,12/10/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000772,JOB-002,1/10/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000773,JOB-019,2/17/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000774,JOB-002,3/4/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000775,JOB-019,4/16/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000776,JOB-011,5/7/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000777,JOB-028,6/5/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000778,JOB-025,7/24/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000779,JOB-020,8/31/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000780,JOB-020,9/11/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000781,JOB-018,10/25/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000782,JOB-018,11/14/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000783,JOB-002,12/24/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000784,JOB-019,1/4/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000785,JOB-016,2/4/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000786,JOB-031,3/26/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000787,JOB-025,4/23/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000788,JOB-032,5/14/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000789,JOB-013,6/26/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000790,JOB-034,7/14/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000791,JOB-013,8/4/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000792,JOB-002,9/7/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000793,JOB-006,1/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000794,JOB-004,2/12/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000795,JOB-010,3/4/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000796,JOB-003,4/6/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000797,JOB-010,5/9/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000798,JOB-014,6/16/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000799,JOB-005,7/5/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000800,JOB-014,8/16/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000801,JOB-003,9/10/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000802,JOB-019,10/14/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000803,JOB-010,11/1/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000804,JOB-018,12/16/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000805,JOB-014,1/2/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000806,JOB-001,2/5/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000807,JOB-026,3/12/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000808,JOB-020,4/8/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000809,JOB-017,5/16/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000810,JOB-018,6/25/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000811,JOB-022,7/17/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000812,JOB-024,8/26/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000813,JOB-026,9/19/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000814,JOB-019,10/10/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000815,JOB-018,11/5/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000816,JOB-035,12/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000817,JOB-022,1/14/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000818,JOB-027,2/23/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000819,JOB-020,3/18/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000820,JOB-032,4/24/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000821,JOB-038,5/26/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000822,JOB-036,6/19/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000823,JOB-031,7/23/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000824,JOB-022,8/21/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000825,JOB-013,9/28/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000826,JOB-005,1/10/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000827,JOB-004,2/7/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000828,JOB-001,3/28/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000829,JOB-004,4/20/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000830,JOB-004,5/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000831,JOB-004,6/24/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000832,JOB-002,7/30/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000833,JOB-006,8/29/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000834,JOB-009,9/14/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000835,JOB-001,10/23/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000836,JOB-012,11/12/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000837,JOB-019,12/24/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000838,JOB-018,1/6/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000839,JOB-012,2/14/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000840,JOB-018,3/10/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000841,JOB-019,4/16/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000842,JOB-019,5/7/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000843,JOB-001,6/12/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000844,JOB-019,7/21/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000845,JOB-028,8/7/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000846,JOB-027,9/16/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000847,JOB-024,10/20/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000848,JOB-026,11/17/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000849,JOB-002,12/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000850,JOB-026,1/17/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000851,JOB-016,2/7/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000852,JOB-023,3/27/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000853,JOB-002,4/1/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000854,JOB-001,5/13/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000855,JOB-038,6/22/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000856,JOB-038,7/21/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000857,JOB-001,8/30/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000858,JOB-037,9/10/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000859,JOB-008,1/25/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000860,JOB-003,2/26/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000861,JOB-002,3/4/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000862,JOB-004,4/26/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000863,JOB-009,5/20/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000864,JOB-015,6/18/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000865,JOB-018,7/5/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000866,JOB-009,8/15/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000867,JOB-008,9/12/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000868,JOB-020,10/3/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000869,JOB-019,11/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000870,JOB-008,12/24/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000871,JOB-014,1/9/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000872,JOB-012,2/8/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000873,JOB-013,3/20/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000874,JOB-003,4/7/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000875,JOB-003,5/23/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000876,JOB-003,6/15/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000877,JOB-023,7/30/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000878,JOB-029,8/18/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000879,JOB-013,9/17/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000880,JOB-035,10/9/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000881,JOB-025,11/21/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000882,JOB-035,12/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000883,JOB-033,1/20/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000884,JOB-033,2/12/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000885,JOB-023,3/30/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000886,JOB-025,4/22/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000887,JOB-024,5/8/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000888,JOB-024,6/24/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000889,JOB-030,7/3/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000890,JOB-037,8/14/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000891,JOB-003,9/9/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000892,JOB-009,1/8/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000893,JOB-008,2/19/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000894,JOB-004,3/13/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000895,JOB-006,4/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000896,JOB-018,5/2/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000897,JOB-020,6/17/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000898,JOB-005,7/18/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000899,JOB-006,8/25/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000900,JOB-005,9/24/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000901,JOB-018,10/3/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000902,JOB-012,11/13/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000903,JOB-020,12/27/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000904,JOB-007,1/28/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000905,JOB-018,2/22/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000906,JOB-015,3/31/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000907,JOB-026,4/17/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000908,JOB-016,5/17/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000909,JOB-018,6/2/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000910,JOB-014,7/11/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000911,JOB-024,8/4/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000912,JOB-023,9/12/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000913,JOB-018,10/9/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000914,JOB-037,11/26/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000915,JOB-033,12/4/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000916,JOB-027,1/23/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000917,JOB-017,2/2/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000918,JOB-017,3/24/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000919,JOB-002,4/7/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000920,JOB-030,5/13/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000921,JOB-029,6/18/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000922,JOB-031,7/23/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000923,JOB-029,8/2/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000924,JOB-036,9/8/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000925,JOB-006,1/19/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000926,JOB-002,2/12/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000927,JOB-003,3/1/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000928,JOB-006,4/4/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000929,JOB-015,5/21/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000930,JOB-020,6/29/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000931,JOB-014,7/11/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000932,JOB-009,8/23/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000933,JOB-019,9/24/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000934,JOB-008,10/21/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000935,JOB-005,11/4/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000936,JOB-017,12/16/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000937,JOB-001,1/13/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000938,JOB-028,2/11/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000939,JOB-019,3/26/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000940,JOB-014,4/21/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000941,JOB-013,5/20/2025,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000942,JOB-020,6/10/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000943,JOB-020,7/18/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000944,JOB-001,8/27/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000945,JOB-026,9/22/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Completed
+GC-000946,JOB-012,10/20/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000947,JOB-014,11/13/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000948,JOB-029,12/8/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000949,JOB-022,1/21/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000950,JOB-023,2/12/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000951,JOB-032,3/5/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000952,JOB-023,4/23/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000953,JOB-039,5/6/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000954,JOB-032,6/9/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000955,JOB-031,7/28/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000956,JOB-002,8/20/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000957,JOB-001,9/8/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000958,JOB-007,1/10/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000959,JOB-003,2/13/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000960,JOB-003,3/8/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000961,JOB-010,4/12/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000962,JOB-005,5/10/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000963,JOB-020,6/27/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000964,JOB-003,7/12/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000965,JOB-010,8/11/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000966,JOB-006,9/23/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000967,JOB-006,10/3/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Open
+GC-000968,JOB-016,11/28/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000969,JOB-005,12/3/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000970,JOB-003,1/20/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000971,JOB-007,2/18/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000972,JOB-026,3/27/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000973,JOB-015,4/3/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000974,JOB-013,5/15/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000975,JOB-001,6/10/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000976,JOB-011,7/7/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,N,Not Required
+GC-000977,JOB-028,8/5/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000978,JOB-012,9/29/2025,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000979,JOB-017,10/30/2025,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000980,JOB-038,11/30/2025,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000981,JOB-023,12/3/2025,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000982,JOB-018,1/19/2026,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000983,JOB-025,2/5/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-000984,JOB-001,3/23/2026,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Completed
+GC-000985,JOB-001,4/28/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000986,JOB-027,5/8/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000987,JOB-027,6/30/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Open
+GC-000988,JOB-029,7/17/2026,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,N,Not Required
+GC-000989,JOB-036,8/24/2026,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000990,JOB-040,9/22/2026,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000991,JOB-004,1/10/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000992,JOB-007,2/29/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000993,JOB-009,3/15/2024,Electrical,A damaged extension cord was found before tools were energized.,Medium,Cord removed from service.,Y,Open
+GC-000994,JOB-005,4/26/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000995,JOB-009,5/10/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
+GC-000996,JOB-010,6/24/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Completed
+GC-000997,JOB-009,7/1/2024,Struck-By,A spotter stopped a backing vehicle before it entered a pedestrian route.,High,Traffic stopped; route barricaded.,Y,Open
+GC-000998,JOB-002,8/7/2024,Housekeeping,Loose debris was found near a stair landing before shift start.,Medium,Debris removed.,Y,Completed
+GC-000999,JOB-006,9/6/2024,Material Handling,A damaged sling was identified before a scheduled lift.,Critical,Lift canceled; sling quarantined.,Y,Open
+GC-001000,JOB-007,10/15/2024,Fall Protection,Crew stopped before entering an area with an uncovered floor opening. A secured cover was installed.,High,Work paused; opening covered.,Y,Completed
