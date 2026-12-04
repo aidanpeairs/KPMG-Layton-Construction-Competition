@@ -87,8 +87,8 @@ Both dashboards are single HTML files with the data embedded, so they open direc
 The dashboards were generated during development and are not rebuilt by a script in this repository.
 
 **Live Dashboards**
-- [Main Dashboard] (https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/main_dashboard.html)
-- [Agentic Replay Dashboard] (https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/agent_replay_dashboard.html)
+- [Main Dashboard](https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/main_dashboard.html)
+- [Agentic Replay Dashboard](https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/agent_replay_dashboard.html)
 
 ## Limitations
 
