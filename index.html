@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utilizing AI Tools to Identify Jobsite Safety Incidents</title>
+<meta name="description" content="Jobsite safety analytics and an AI monitoring agent. Best in Show for Innovation, University of Utah / KPMG Layton Construction Data Analytics Competition.">
+<style>
+:root{
+  --bg:#F5F4F2;--card:#FFFFFF;--ink:#111111;--mute:#555555;--line:#DDD9D4;
+  --red:#B3001B;--red-btn:#CC0000;--btn-text:#FFFFFF;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0E0E0E;--card:#1C1C1C;--ink:#F2F0EC;--mute:#AAAAAA;--line:#333333;--red-btn:#E0302F}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--red-btn)}
+.top{background:var(--red);color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;padding:12px 20px;text-align:center}
+.wrap{max-width:1040px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:8px 0 12px}
+h2{font-size:24px;margin:44px 0 12px}
+h3{font-size:18px;margin:0 0 6px}
+.badge{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:19px;color:var(--mute);max-width:760px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.btn{display:inline-block;background:var(--red-btn);color:var(--btn-text);text-decoration:none;font-weight:600;padding:12px 20px;border-radius:10px;border:2px solid var(--red-btn)}
+.btn:hover,.btn:focus{filter:brightness(.92);outline:none}
+.btn.alt{background:transparent;color:var(--red-btn)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.card img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin-bottom:14px}
+.card p{margin:0 0 14px;color:var(--mute)}
+.card .btn{margin-top:auto;align-self:flex-start}
+table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 18px}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;margin-bottom:8px}
+.note{background:var(--card);border-left:5px solid var(--red);border-radius:8px;padding:14px 18px;color:var(--mute)}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<div class="top">THE UNIVERSITY OF UTAH · KPMG LAYTON CONSTRUCTION DATA ANALYTICS COMPETITION</div>
+<main class="wrap">
+
+<span class="badge">Best in Show for Innovation · November 2026</span>
+<h1>Utilizing AI Tools to Identify Jobsite Safety Incidents</h1>
+<p class="lead">We analyzed what drives jobsite safety incidents across 40 jobs (10.2 million work hours, 123 incidents and 1,000 good catches), ranked incidents by severity, and built a weekly monitoring agent that flags higher-risk jobs.</p>
+
+<div class="btns">
+  <a class="btn" href="https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/main_dashboard.html">Open the main dashboard</a>
+  <a class="btn" href="https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/agent_replay_dashboard.html">Open the agent replay dashboard</a>
+  <a class="btn alt" href="presentation/TeamSam_Presentation.pptx">Download the presentation</a>
+  <a class="btn alt" href="https://github.com/aidanpeairs/KPMG-Layton-Construction-Competition">View the code and data on GitHub</a>
+</div>
+
+<h2>The dashboards</h2>
+<div class="cards">
+  <div class="card">
+    <img src="images/main_dashboard_screenshot.png" alt="Screenshot of the main jobsite safety dashboard with filters, key numbers and charts">
+    <h3>Main dashboard</h3>
+    <p>A portfolio view of all 40 jobs. Filter by project status and type, and switch the charts between incident rate, severity points and good catches.</p>
+    <a class="btn" href="https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/main_dashboard.html">Open the main dashboard</a>
+  </div>
+  <div class="card">
+    <img src="images/agent_dashboard_screenshot.png" alt="Screenshot of the agent replay dashboard, a heatmap of jobs by week with red and amber alert cells and severity and good-catch dots">
+    <h3>Agent replay dashboard</h3>
+    <p>Steps through every Monday from February 2024 to September 2026 to show which jobs the agent would have flagged, using only earlier data. Dots show severity points and good catches, and one checkbox reveals what happened next.</p>
+    <a class="btn" href="https://aidanpeairs.github.io/KPMG-Layton-Construction-Competition/dashboards/agent_replay_dashboard.html">Open the agent replay dashboard</a>
+  </div>
+</div>
+
+<h2>What we found</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Finding</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>Overall incident rate</td><td>2.4 per 200,000 hours worked</td></tr>
+    <tr><td>A job’s first 90 days</td><td>About 2× the incident rate of later days (2.3× when weighted by severity)</td></tr>
+    <tr><td>Days with overtime above 20% of hours</td><td>About 4× the incident rate</td></tr>
+    <tr><td>Days with 63 or fewer workers</td><td>About 1.9× the incident rate</td></tr>
+    <tr><td>Jobs that leave issues open longest</td><td>About 1.6× the rate of the fastest-closing jobs (exploratory)</td></tr>
+    <tr><td>Agent replay</td><td>Weeks flagged Priority had 1.9× the incidents and 1.9× the severity of OK weeks</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>How it works</h2>
+<div class="steps">
+  <div class="step"><h3>Check and analyze</h3><p>Six data files were checked and joined. We tested which conditions go with more incidents.</p></div>
+  <div class="step"><h3>Rank severity</h3><p>Incidents are scored in OSHA seriousness order: first aid 1, recordable 5, lost time 9. The weights can be changed in one line of code.</p></div>
+  <div class="step"><h3>Flag higher-risk jobs</h3><p>A weekly agent built with Claude and Python marks jobs in their first 90 days as Priority and shows other risk signals as context. People decide every action.</p></div>
+</div>
+
+<h2>Please note</h2>
+<p class="note">The data is mock data provided for privacy and security, so the numbers describe this dataset and would need re-testing on real jobsite data. The results are associations, not proof of cause, and the agent replay tests the rules on the same data they were built from, so its results are optimistic.</p>
+
+<footer>
+  Team: Aidan Peairs and Brian Kruse. Analysis, agent and dashboards developed with Claude (Anthropic), Python and HTML.
+</footer>
+</main>
+</body>
+</html>
